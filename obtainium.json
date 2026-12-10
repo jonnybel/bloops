@@ -1,0 +1,16 @@
+{
+  "apps": [
+    {
+      "id": "dev.jonnybel.bloops",
+      "url": "https://github.com/jonnybel/bloops",
+      "author": "jonnybel",
+      "name": "Bloops",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"\",\"filterReleaseNotesByRegEx\":\"\",\"verifyLatestTag\":false,\"sortMethodChoice\":\"date\",\"useLatestAssetDateAsReleaseDate\":false,\"releaseTitleAsVersion\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"^app-release\\\\.apk$\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":false,\"appName\":\"\",\"appAuthor\":\"\",\"shizukuPretendToBeGooglePlay\":false,\"allowInsecure\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"An oil-paint physics home screen for Android\",\"refreshBeforeDownload\":false}",
+      "categories": [],
+      "allowIdChange": false,
+      "overrideSource": "GitHub"
+    }
+  ],
+  "settings": null
+}
