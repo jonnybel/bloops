@@ -1,0 +1,5 @@
+Release v0.1.1:
+- Reproducible release builds for F-Droid and IzzyOnDroid verification
+- Added Fastlane store metadata (icon, screenshots, descriptions, changelogs)
+- Added SHA256SUMS.txt release checksums and 1-tap Obtainium link
+- Refined Usage access onboarding copy
