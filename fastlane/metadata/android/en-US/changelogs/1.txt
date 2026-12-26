@@ -1,0 +1,6 @@
+Initial public release (v0.1.0):
+- Oil-paint Android 13+ home screen launcher (AGSL RuntimeShader)
+- Per-app colour and shape by vibe (Kubelka-Munk pigment mixing + remix sliders)
+- Usage-driven size and weight scaling (Week, Month, Year, All time)
+- 20-point soft-body squish, drag, tilt gravity, shake, and Chrome/Holo/Gloss/Off shine
+- Offline by design with no INTERNET permission and local-only settings

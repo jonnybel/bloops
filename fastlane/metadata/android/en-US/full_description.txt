@@ -1,0 +1,13 @@
+Bloops is an oil-paint Android home screen where every app gets its own colour and shape based on its vibe — and grows or shrinks in size depending on how much you use it.
+
+Instead of a grid of identical icons, your apps live as soft, painted shapes over light or dark holographic foil. Yellow circles are play, blue squares are logic, and red triangles are intensity, blending smoothly into intermediate colours and polygons. The apps you open most grow larger, richer, and heavier, while rarely used apps shrink into the background.
+
+Nothing is deleted and nothing is scored — no streaks, timers, or screen-time guilt, just a living portrait of what you actually use.
+
+- Tap to squish and launch, drag to stretch and nudge neighbours, shake to jostle, or tilt for gravity and shine.
+- Long-press anywhere to remix any app's colour, hide apps, switch the usage window (Week, Month, Year, All time), or tweak look and shape settings.
+- Completely offline: no internet permission, no cloud backups, no accounts, and no analytics — everything stays on your device.
+
+Requires Android 13+ and asks for Usage access during setup (usable without it; switch back to your previous home app any time in Android Settings). Widgets and icon packs are intentionally not included.
+
+Unofficial fan project inspired by Julio Torres's Color Theories — no affiliation with Julio Torres or HBO.

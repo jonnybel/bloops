@@ -24,7 +24,6 @@ val releaseStoreFile = signingValue("storeFile", "RELEASE_STORE_FILE")
 val releaseStorePassword = signingValue("storePassword", "RELEASE_STORE_PASSWORD")
 val releaseKeyAlias = signingValue("keyAlias", "RELEASE_KEY_ALIAS")
 val releaseKeyPassword = signingValue("keyPassword", "RELEASE_KEY_PASSWORD")
-val isCi = System.getenv("CI") == "true"
 val hasReleaseSigning = releaseStoreFile != null &&
     releaseStorePassword != null &&
     releaseKeyAlias != null &&
@@ -61,9 +60,8 @@ android {
         release {
             if (hasReleaseSigning) {
                 signingConfig = signingConfigs.getByName("release")
-            } else if (!isCi) {
-                signingConfig = signingConfigs.getByName("debug")
             }
+            isCrunchPngs = false
             vcsInfo.include = false
             optimization {
                 enable = true
@@ -81,6 +79,14 @@ android {
     buildFeatures {
         compose = true
         buildConfig = true
+    }
+}
+
+// Baseline/startup ART profiles compiled from library profiles are non-deterministic
+// across build environments and break F-Droid reproducible-build verification.
+tasks.configureEach {
+    if (name.contains("ArtProfile") || name.contains("StartupProfile")) {
+        enabled = false
     }
 }
 

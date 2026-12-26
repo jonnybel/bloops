@@ -55,7 +55,7 @@ fun UsageAccessOnboarding(
             )
             Spacer(Modifier.height(14.dp))
             Text(
-                "Apps you reach for grow bigger and heavier, while unused ones drift away. All usage stays on your device — Bloops has no internet permission.",
+                "Apps grow or shrink in size depending on how much you use them. All usage stays on your device — Bloops has no internet permission.",
                 style = MaterialTheme.typography.bodyLarge,
                 color = Color.White.copy(alpha = 0.78f),
                 textAlign = TextAlign.Center,
