@@ -21,3 +21,5 @@ REQUIREMENTS AND NOTES
 - Requires Android 13 or higher (API 33+) for AGSL RuntimeShader graphics.
 - Asks for Android Usage access during onboarding so blobs can react to your app usage. You can still open apps without it, or switch back to your previous Home app at any time in Android Settings.
 - Intentionally minimal: widgets, icon packs, and multi-page grids are not included.
+
+Unofficial fan project inspired by Julio Torres's Color Theories — no affiliation with Julio Torres or HBO.
