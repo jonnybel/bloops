@@ -1,6 +1,6 @@
 <h1><img src="docs/media/icon.png" width="38" alt="Bloops icon" align="absmiddle" /> Bloops</h1>
 
-An Android home screen where the apps you reach for swell up and sink toward the bottom, while the ones you ignore shrink, darken, and drift away.
+An Android home screen where every app gets its colour and shape from its vibe — and grows or shrinks in size depending on how much you use it.
 
 <p>
   <img src="docs/media/demo.webp" width="260" alt="Bloops pop-in animation and tilt physics" />
@@ -10,7 +10,7 @@ An Android home screen where the apps you reach for swell up and sink toward the
 
 ## Why I made it
 
-I watched Julio Torres's HBO special *Color Theories* and couldn't stop thinking about the "green" bit — where every app has its own shape and weight, the ones you use grow bigger and heavier, and the neglected ones drift off — plus the clear glass plate of primary paints at the end (yellow circles for play, blue squares for logic, red triangles for rage).
+I watched Julio Torres's HBO special *Color Theories* and couldn't stop thinking about the "green" bit — where every app has its own colour, shape, and size based on what it's for and how much you use it — plus the clear glass plate of primary paints at the end (yellow circles for play, blue squares for logic, red triangles for rage).
 
 I wanted to try living with that on my actual phone. A widget couldn't break out of a grid, so I built a full launcher and went down a few fun rabbit holes: porting Kubelka-Munk pigment mixing from `spectral.js` so yellow and blue actually mix into green instead of grey, morphing polygons between circles/squares/triangles, writing a 20-point soft-body squish simulation, and layering tilt-reactive chrome over holographic foil.
 
@@ -42,7 +42,7 @@ Requires **Android 13+ (API 33+)** for AGSL `RuntimeShader`.
 <details>
 <summary>Share with a friend (copy-paste text)</summary>
 
-> Try Bloops (an oil-paint physics home screen for Android 13+):
+> Try Bloops (an Android 13+ home screen where apps get their colour & shape from their vibe and grow or shrink with usage):
 > 1. Install Obtainium (auto-updater for open-source Android apps): https://obtainium.imranr.dev/
 > 2. Tap this link on your phone to install Bloops with automatic updates:
 >    https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22dev.jonnybel.bloops%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fjonnybel%2Fbloops%22%2C%22author%22%3A%22jonnybel%22%2C%22name%22%3A%22Bloops%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22%5Eapp-release%5C%5C%5C%5C.apk%24%5C%22%2C%5C%22fallbackToOlderReleases%5C%22%3Atrue%2C%5C%22about%5C%22%3A%5C%22An%20oil-paint%20physics%20home%20screen%20for%20Android%5C%22%7D%22%2C%22overrideSource%22%3A%22GitHub%22%7D

@@ -1,12 +1,14 @@
-Bloops is an oil-paint physics home screen for Android. Instead of a fixed grid of identical icons, your apps live as soft, painted blobs floating over light or dark holographic foil. The apps you reach for every day swell up, grow richer in colour, and sink toward the bottom of the screen. The apps you ignore shrink, darken, and drift away toward the top.
+Bloops is an oil-paint Android home screen where every app gets its own colour and shape based on its vibe — and grows or shrinks in size depending on how much you use it.
 
-Nothing is deleted, and nothing is scored. There are no streaks, timers, or screen-time guilt — just a calm, physical portrait of what you actually use.
+Instead of a fixed grid of identical icons, your apps live as soft, painted shapes over light or dark holographic foil. Yellow circles are play, blue squares are logic, and red triangles are intensity, blending smoothly into intermediate colours and polygons. The apps you open most grow larger, richer, and heavier, while rarely used apps shrink into the background.
+
+Nothing is deleted, and nothing is scored. There are no streaks, timers, or screen-time guilt — just a living portrait of what you actually use.
 
 HOW IT WORKS
 
-- Weight and buoyancy: Size and weight come from Android's UsageStatsManager over your chosen window (Week, Month, Year, or All time). Newly installed apps start at a medium novelty weight for a few days so they do not vanish right away.
-- Paint-mixed colours and shapes: Every app gets a yellow (play), blue (logic), and red (intensity) mix using Kubelka-Munk spectral pigment mixing — so yellow and blue mix into real green instead of grey — and morphs smoothly between circle, square, and triangle. Tap any app's colour pie in the app list to remix it with three sliders.
-- Tactile oil paint and soft-body physics: Each blob is a 20-point soft-body ring. Tap to squish before launching, drag to stretch and dent neighbours, shake to jostle the pile, and tilt your phone for gravity and AGSL brushstroke shine (Chrome, Holo, Gloss, or Off).
+- Colours and shapes by vibe: Every app gets a yellow (play), blue (logic), and red (intensity) mix using Kubelka-Munk spectral pigment mixing — so yellow and blue mix into real green instead of grey — and morphs smoothly between circle, square, and triangle. Tap any app's colour pie in the app list to remix it with three sliders.
+- Size from usage: Each app's size and weight come from Android's UsageStatsManager over your chosen window (Week, Month, Year, or All time). Newly installed apps start at a medium novelty size for a few days so they do not vanish right away, and apps below your minimum threshold stay off the canvas.
+- Tactile oil paint and soft-body physics: Each shape is a 20-point soft-body ring. Tap to squish before launching, drag to stretch and dent neighbours, shake to jostle the pile, and tilt your phone for gravity and AGSL brushstroke shine (Chrome, Holo, Gloss, or Off).
 - Long-press controls: Long-press anywhere on the home screen to refresh the layout, switch the usage window, browse Allowed and Hidden apps with real minutes and launch counts (swipe to hide with undo), or open Settings for Look, Shapes, Apps, Screen edges, and local Diagnostics.
 
 PRIVATE BY CONSTRUCTION

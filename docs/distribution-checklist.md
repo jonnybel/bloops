@@ -81,11 +81,11 @@ Both F-Droid and IzzyOnDroid read Fastlane metadata **from the exact release tag
 - **Categories:** `System`, `Theming`
 - **Summary:**
   ```text
-  Oil-paint physics home screen where used apps sink and unused ones drift away
+  Home screen where apps get colour & shape from their vibe and scale with usage
   ```
 - **Description:**
   ```text
-  Bloops is an offline Android 13+ home screen launcher where installed apps appear as soft, oil-painted blobs over holographic foil. Frequently used apps grow larger, richer in colour, and heavier (settling toward the bottom via tilt gravity), while neglected apps shrink, darken, and drift toward the top. Uses Kubelka-Munk spectral pigment mixing, 20-point soft-body squish physics, and AGSL RuntimeShader lighting. Declares no INTERNET permission, disables cloud backups, and keeps all usage stats and preferences strictly on device.
+  Bloops is an offline Android 13+ home screen launcher where every app gets its colour and shape from its vibe (yellow circles for play, blue squares for logic, red triangles for intensity, blended via Kubelka-Munk spectral pigment mixing) and grows or shrinks in size depending on how much you use it. Uses 20-point soft-body squish physics and AGSL RuntimeShader lighting over holographic foil. Declares no INTERNET permission, disables cloud backups, and keeps all usage stats and preferences strictly on device.
   ```
 - **Build instructions:**
   ```text
